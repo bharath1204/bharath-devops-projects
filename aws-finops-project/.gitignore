@@ -1,0 +1,18 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+
+# Environment variables and credentials
+.env
+*.pem
+.aws/
+
+# Generated temporary files
+*.log
+
+# Generated AWS reports
+reports/*.csv
