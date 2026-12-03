@@ -1,0 +1,11 @@
+# Private SSL keys and certificates
+*.key
+*.pem
+
+# Environment variables
+.env
+.env.*
+
+# Temporary files
+*.log
+*.tmp
